@@ -7,3 +7,12 @@ On the backend, MongoDB is used for efficient data storage and retrieval, while 
 
 Key features include dynamic link management, real-time updates, user-friendly interface, and optimized performance. LinkedTree showcases strong full-stack development skills, combining modern technologies to build a practical and scalable web solution.
 
+## 🛠️ Tech Stack
+
+| Layer | Technology |
+|-------|------------|
+| Frontend | Next.js, Tailwind CSS |
+| Backend | MongoDB /Node |
+| PostMan |Api Testing |
+| Deployment | Vercel |
+| Generative AI |

@@ -15,4 +15,4 @@ Key features include dynamic link management, real-time updates, user-friendly i
 | Backend | MongoDB /Node |
 | PostMan |Api Testing |
 | Deployment | Vercel |
-| Generative AI |
+| Generative AI      |
